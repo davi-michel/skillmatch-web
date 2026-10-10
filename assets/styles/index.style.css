@@ -1,0 +1,93 @@
+:root {
+  --primary: #0d47a1;
+  --bg-dark: #121212;
+  --bg-card: #1e1e1e;
+  --text: #e0e0e0;
+  --border: #333333;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0; padding: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: var(--bg-dark); color: var(--text);
+}
+
+.interface-container {
+  width: 100%; max-width: 1200px;
+  margin: 0 auto; padding: 0 20px;
+}
+
+header {
+  background-color: #0a0a0a; padding: 25px 0;
+  border-bottom: 3px solid var(--primary); text-align: center;
+}
+
+header h1 { margin: 0; color: #fff; }
+
+.main-grid {
+  display: grid; grid-template-columns: 1fr; gap: 30px; margin: 30px auto;
+}
+
+@media (min-width: 900px) {
+  .main-grid { grid-template-columns: 1fr 1fr; }
+}
+
+section {
+  background: #1a1a1a; padding: 20px;
+  border-radius: 8px; border: 1px solid var(--border);
+}
+
+.campo-grupo { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+.campo-linha { display: flex; gap: 15px; }
+.campo-linha .campo-grupo { flex: 1; }
+
+input[type="text"], input[type="number"], select {
+  width: 100%; padding: 10px; background: #252525;
+  border: 1px solid var(--border); color: #fff; border-radius: 4px;
+}
+
+/* Foco visível explícito por acessibilidade (RF09) */
+input:focus, select:focus, button:focus, .vaga-card:focus {
+  outline: 3px solid #64b5f6; outline-offset: 2px;
+}
+
+fieldset { border: 1px solid var(--border); padding: 15px; border-radius: 6px; margin-bottom: 15px; }
+.checkbox-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+
+@media (min-width: 480px) { .checkbox-grid { grid-template-columns: 1fr 1fr; } }
+
+.checkbox-grid label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.campo-checkbox-linha { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; }
+
+button {
+  width: 100%; padding: 12px; background: var(--primary);
+  color: #fff; border: none; font-weight: bold; border-radius: 4px; cursor: pointer;
+}
+
+.vagas-grid { display: flex; flex-direction: column; gap: 12px; margin-top: 15px; }
+
+.vaga-card {
+  background: var(--bg-card); padding: 15px;
+  border-radius: 6px; border-left: 5px solid var(--border);
+}
+
+.compatibilidade-alta { border-left-color: #2e7d32; }
+.compatibilidade-média { border-left-color: #f57c00; }
+.compatibilidade-baixa { border-left-color: #c62828; }
+
+.badge-compatibilidade {
+  display: inline-block; padding: 4px 6px; background: #333;
+  border-radius: 4px; font-size: 0.8rem; margin-top: 8px;
+}
+
+.card-destaque { background: #1b5e20; padding: 15px; border-radius: 6px; color: #fff; }
+.estudo-box { background: rgba(0,0,0,0.2); padding: 10px; border-radius: 4px; margin-top: 8px; }
+.panorama-box { background: #252525; padding: 12px; border-radius: 6px; margin-bottom: 15px; }
+.status-mensagem { padding: 15px; text-align: center; background: #222; border-radius: 6px; }
+
+footer {
+  background: #0a0a0a; padding: 15px 0; text-align: center;
+  font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 30px;
+}

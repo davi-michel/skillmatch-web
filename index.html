@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkillMatch Regional - Encontre as melhores vagas de front-end personalizadas para as suas habilidades e estado.">
+  <title>SkillMatch Regional | Motor de Oportunidades</title>
+  <link rel="stylesheet" href="./assets/styles/index.style.css">
+</head>
+<body>
+
+  <header>
+    <div class="interface-container">
+      <h1>🚀 SkillMatch Regional</h1>
+      <p>Alinhamento inteligente de vagas corporativas por competência e localização</p>
+    </div>
+  </header>
+
+  <main class="interface-container main-grid">
+    <section aria-labelledby="titulo-form">
+      <h2 id="titulo-form">👤 Seu Perfil Profissional</h2>
+      <form id="form-perfil">
+        <div class="campo-grupo">
+          <label for="nome">Nome Completo:</label>
+          <input type="text" id="nome" required placeholder="Ex: Davi Michel">
+        </div>
+
+        <div class="campo-linha">
+          <div class="campo-grupo">
+            <label for="uf">Sua Região (UF):</label>
+            <select id="uf" required>
+              <option value="">Selecione...</option>
+              <option value="SP">São Paulo (SP)</option>
+              <option value="RJ">Rio de Janeiro (RJ)</option>
+              <option value="MG">Minas Gerais (MG)</option>
+              <option value="ES">Espírito Santo (ES)</option>
+              <option value="PR">Paraná (PR)</option>
+              <option value="SC">Santa Catarina (SC)</option>
+              <option value="RS">Rio Grande do Sul (RS)</option>
+            </select>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="experiencia">Tempo de Experiência (Meses):</label>
+            <input type="number" id="experiencia" min="0" required placeholder="0">
+          </div>
+        </div>
+
+        <!-- Grupo obrigatório de no mínimo 8 checkboxes (RF10) -->
+        <fieldset>
+          <legend>🛠️ Suas Competências Técnicas (Marque as que domina)</legend>
+          <div class="checkbox-grid">
+            <label><input type="checkbox" name="habilidade" value="HTML"> HTML5 Semântico</label>
+            <label><input type="checkbox" name="habilidade" value="CSS"> CSS3 Flexbox/Grid</label>
+            <label><input type="checkbox" name="habilidade" value="JavaScript"> JavaScript Moderno</label>
+            <label><input type="checkbox" name="habilidade" value="React"> React.js SPA</label>
+            <label><input type="checkbox" name="habilidade" value="Git"> Git & Versionamento</label>
+            <label><input type="checkbox" name="habilidade" value="SEO"> Técnicas de SEO</label>
+            <label><input type="checkbox" name="habilidade" value="Acessibilidade"> Acessibilidade Web</label>
+            <label><input type="checkbox" name="habilidade" value="UI/UX"> Fundamentos de UI/UX</label>
+          </div>
+        </fieldset>
+
+        <div class="campo-checkbox-linha">
+          <input type="checkbox" id="filtrar-remoto" checked>
+          <label for="filtrar-remoto">Incluir oportunidades em modalidade Remota</label>
+        </div>
+
+        <button type="submit">Analisar Oportunidades Elegíveis</button>
+      </form>
+    </section>
+
+    <section aria-label="Painel de resultados e vagas encontradas">
+      <h2>📊 Diagnóstico do Mercado Regional</h2>
+      <div id="vaga-destaque"></div>
+      <div id="panorama-regiao"></div>
+      <h3>💼 Oportunidades Disponíveis para o seu Escopo</h3>
+      <div id="lista-vagas" class="vagas-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="interface-container">
+      <p>&copy; 2026 SkillMatch Regional S.A. Desenvolvimento de Performance Técnica.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./assets/scripts/main.js"></script>
+</body>
+</html>
