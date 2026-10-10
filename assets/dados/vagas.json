@@ -1,0 +1,14 @@
+[
+  { "id": 1, "empresa": "TechSoluções", "cargo": "Desenvolvedor Front-End Júnior", "requisitos": ["HTML", "CSS", "JavaScript"], "salario": 3500.00, "modalidade": "Presencial", "estado": "SP" },
+  { "id": 2, "empresa": "WebCorp", "cargo": "Analista React", "requisitos": ["HTML", "CSS", "JavaScript", "React", "Git"], "salario": 5000.00, "modalidade": "Remoto", "abrangencia": "Nacional", "estado": "RJ" },
+  { "id": 3, "empresa": "DevBuilders", "cargo": "Engenheiro de Software Júnior", "requisitos": ["JavaScript", "Git", "SEO"], "salario": 4200.00, "modalidade": "Presencial", "estado": "MG" },
+  { "id": 4, "empresa": "PixelArt", "cargo": "UI Developer", "requisitos": ["HTML", "CSS", "UI/UX"], "salario": 3800.00, "modalidade": "Remoto", "abrangencia": "Estadual", "estado": "SP" },
+  { "id": 5, "empresa": "InovaTech", "cargo": "Front-End Engineer", "requisitos": ["HTML", "CSS", "JavaScript", "React", "Git", "SEO"], "salario": 6000.00, "modalidade": "Presencial", "estado": "PR" },
+  { "id": 6, "empresa": "GlobalCode", "cargo": "Programador Web Júnior", "requisitos": ["HTML", "JavaScript", "Git"], "salario": 3200.00, "modalidade": "Remoto", "abrangencia": "Nacional", "estado": "SC" },
+  { "id": 7, "empresa": "AlphaDigital", "cargo": "Desenvolvedor Interfaces", "requisitos": ["HTML", "CSS", "Acessibilidade"], "salario": 4000.00, "modalidade": "Presencial", "estado": "RS" },
+  { "id": 8, "empresa": "SoftSolutions", "cargo": "Front-End Pleno", "requisitos": ["HTML", "CSS", "JavaScript", "React", "Acessibilidade", "Git"], "salario": 7000.00, "modalidade": "Remoto", "abrangencia": "Estadual", "estado": "MG" },
+  { "id": 9, "empresa": "StartUpX", "cargo": "Júnior Web Dev", "requisitos": ["HTML", "CSS", "JavaScript", "Git"], "salario": 3600.00, "modalidade": "Presencial", "estado": "ES" },
+  { "id": 10, "empresa": "CoreSystems", "cargo": "Suporte Técnico Front", "requisitos": ["HTML", "JavaScript"], "salario": 2800.00, "modalidade": "Presencial", "estado": "SP" }
+]
+
+
